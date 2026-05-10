@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>🪰 러브버그 박멸 대작전!</title>
+  <script type="module" crossorigin src="/assets/index-B6u6YFW8.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CJUpq8oz.css">
+</head>
+<body>
+
+<!-- ===== START SCREEN ===== -->
+<div id="start-screen" class="screen">
+  <div class="title-wrap">
+    <span class="title-emoji" id="title-emoji"></span>
+    <div class="title-text">러브버그 박멸 대작전!</div>
+    <div class="title-sub">30초 안에 최대한 많은 러브버그를 잡아라!</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">⚔️ 무기 선택</div>
+    <div class="weapons-grid" id="weapon-select-grid">
+      <button class="weapon-btn selected" data-weapon="swatter">
+        <span class="w-emoji" id="swatter-btn-icon"></span>
+        <div class="w-name">파리채</div>
+        <div class="w-spec">0.4초 쿨<br>5연타 콤보 +1pt</div>
+      </button>
+      <button class="weapon-btn" data-weapon="newspaper">
+        <span class="w-emoji">🗞️</span>
+        <div class="w-name">신문지</div>
+        <div class="w-spec">타격 2pt<br>주변 적 감속↓ 0.8초 쿨</div>
+      </button>
+      <button class="weapon-btn" data-weapon="electric">
+        <span class="w-emoji" id="electric-btn-icon"></span>
+        <div class="w-name">전기모기채</div>
+        <div class="w-spec">연쇄 감전!<br>주변까지 +1pt 0.5초 쿨</div>
+      </button>
+      <button class="weapon-btn" data-weapon="slipper">
+        <span class="w-emoji" id="slipper-btn-icon"></span>
+        <div class="w-name">슬리퍼</div>
+        <div class="w-spec">광역 폭격<br>어디든 클릭 1.0초 쿨</div>
+      </button>
+    </div>
+  </div>
+
+  <div class="card rules-card">
+    <div class="rules" id="weapon-desc"></div>
+  </div>
+
+  <button class="start-btn" id="start-btn">시작!</button>
+</div>
+
+<!-- ===== GAME SCREEN ===== -->
+<div id="game-screen" class="screen hidden">
+  <div class="hud">
+    <div class="hud-block">
+      <div class="hud-label">점수</div>
+      <div class="hud-val" id="score-val">0</div>
+    </div>
+    <div class="hud-block">
+      <div class="hud-label">⏱ 남은 시간</div>
+      <div class="hud-val" id="timer-val">30</div>
+    </div>
+    <div class="hud-block">
+      <div class="hud-label">현재 무기</div>
+      <div class="hud-val" id="weapon-val">🏓</div>
+      <div class="cd-bar"><div id="cd-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <div id="game-area"></div>
+</div>
+
+<!-- custom cursor (desktop) -->
+<div id="cursor"></div>
+
+<!-- ===== COUNTDOWN OVERLAY ===== -->
+<div id="countdown-overlay" class="hidden">
+  <div class="cd-num" id="cd-num">3</div>
+</div>
+
+<!-- ===== NAME SCREEN ===== -->
+<div id="name-screen" class="screen hidden">
+  <div class="ns-score" id="ns-score-val">0</div>
+  <div class="ns-label">마리의 러브버그를 해치웠어요! 🎉</div>
+  <div class="ns-prompt">이름을 입력하고 순위를 등록하세요</div>
+  <input class="ns-input" id="ns-name-input" type="text" placeholder="닉네임 입력..." maxlength="12" />
+  <br>
+  <button class="confirm-btn" id="confirm-btn">순위 등록 →</button>
+  <button class="skip-btn" id="skip-btn">건너뛰기</button>
+</div>
+
+<!-- ===== RESULT SCREEN ===== -->
+<div id="result-screen" class="screen hidden">
+  <div class="rs-inner">
+    <div class="rs-title">🏆 결과 발표</div>
+    <div class="rs-score" id="rs-score-val">0</div>
+    <div class="rs-score-label">마리 잡음!</div>
+    <div class="rs-rank-badge" id="rs-rank-badge"></div>
+
+    <div class="lbs">
+      <div class="lb">
+        <div class="lb-title">📅 오늘의 순위</div>
+        <div id="lb-today"></div>
+      </div>
+      <div class="lb">
+        <div class="lb-title">🏅 역대 챔피언</div>
+        <div id="lb-alltime"></div>
+      </div>
+    </div>
+
+    <div class="rs-btns">
+      <button class="rs-btn btn-share" id="share-btn">📤 결과 공유하기</button>
+      <button class="rs-btn btn-again" id="again-btn">🔄 다시 하기</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== TOAST ===== -->
+<div id="toast"></div>
+
+</body>
+</html>

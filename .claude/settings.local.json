@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open http://localhost:5174)",
+      "Bash(curl -s http://localhost:5174/src/main.js)",
+      "Bash(ipconfig getifaddr *)"
+    ]
+  }
+}

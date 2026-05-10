@@ -3,7 +3,12 @@
     "allow": [
       "Bash(open http://localhost:5174)",
       "Bash(curl -s http://localhost:5174/src/main.js)",
-      "Bash(ipconfig getifaddr *)"
+      "Bash(ipconfig getifaddr *)",
+      "Bash(gh repo *)",
+      "Bash(git remote *)",
+      "Bash(cat .gitignore)",
+      "Bash(ls .github/)",
+      "Bash(git log *)"
     ]
   }
 }
